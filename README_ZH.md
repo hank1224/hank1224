@@ -29,7 +29,7 @@
 
 ## 技術棧與其他經歷
 
-- **AI 與多模態**：`Python`, `PyTorch`, VLMs (`OpenAI` / `Gemini` / `Anthropic` / `Ollama`), `ColQwen2.5`, `LangGraph`, `PGvector`, `Pydantic`, World Models & MPC
-- **後端與雲端**：`Java`, `Spring Boot` (`AOP`), `FastAPI`, `Redis`, `TypeScript`, `OpenFeature`, `Docker`, `GCP Cloud Run`, `AWS`, `GitHub Actions`
-- **Agent 開發與治理**：`AGENT.md` (`Claude Code` / `Codex` / `Antigravity`), `uv`, `pytest`, `Langfuse`, `LiteLLM`, `NeMo Guardrails`, `Pulumi`, `SBOM / SLSA`
-- **其他經歷**：參與**中華郵政**、**中鼎工程（CTCI）**、**華泰電子（OSE）** AI 產學專案，完成 **TSMC 智慧製造學程**；建置 [`SA_ClientCenter`](https://github.com/hank1224/SA_ClientCenter) 助 50 人跨組協作奪年級**第一名**。
+- **AI 系統工程**：`Python`、`PyTorch`、LLM Agent、Agentic Workflow、Multi-Agent、`LangGraph`、RAG、Hybrid Search（`ColQwen2.5`）、Schema 約束生成（`Pydantic`）、推論可靠性與自動評估（`RAGAS`）
+- **雲原生與後端**：`AWS`、`GCP`（`Cloud Run`）、`Docker`、IaC、`FastAPI`、`Spring Boot`、`Django`、RESTful API、`SQL`（`PostgreSQL` / `PGVector`）、`Redis`、`OpenFeature`、`Linux`、`Git`
+- **MLOps 與自動化維運**：DevOps、`CI/CD`、`GitHub Actions`、`vLLM`、`Ollama`、Quantization、`Airflow`、Data Pipeline、自動化測試與 QA（`pytest`、`ruff`、`mypy`）
+- **其他經歷**：參與**中華郵政**、**中鼎工程（CTCI）**、**華泰電子（OSE）** AI 產學專案，完成 **TSMC 智慧製造學程**；主導 [`YanlinGTA`](https://github.com/howardtuan/YanlinGTA) 四層測試、CI 與 VRAM／效能最佳化。

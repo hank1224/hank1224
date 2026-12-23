@@ -29,7 +29,7 @@ I build reliable multimodal AI pipelines, cloud-native backend platforms, and ag
 
 ## Stack & More
 
-- **AI & Multimodal**: `Python`, `PyTorch`, VLMs (`OpenAI` / `Gemini` / `Anthropic` / `Ollama`), `ColQwen2.5`, `LangGraph`, `PGvector`, `Pydantic`, World Models & MPC
-- **Backend & Cloud**: `Java`, `Spring Boot` (`AOP`), `FastAPI`, `Redis`, `TypeScript`, `OpenFeature`, `Docker`, `GCP Cloud Run`, `AWS`, `GitHub Actions`
-- **Agentic Dev & Governance**: `AGENT.md` (`Claude Code` / `Codex` / `Antigravity`), `uv`, `pytest`, `Langfuse`, `LiteLLM`, `NeMo Guardrails`, `Pulumi`, `SBOM / SLSA`
-- **Previously**: AI collaborations with **Chunghwa Post**, **CTCI**, and **OSE**; **TSMC Intelligent Manufacturing Curriculum**; built [`SA_ClientCenter`](https://github.com/hank1224/SA_ClientCenter) (50 students, **1st place**).
+- **AI Systems Engineering**: `Python`, `PyTorch`, LLM Agents, Agentic Workflows, Multi-Agent, `LangGraph`, RAG, Hybrid Search (`ColQwen2.5`), Schema-Guided Generation (`Pydantic`), Inference Reliability & Automated Eval (`RAGAS`)
+- **Cloud-Native & Backend**: `AWS`, `GCP` (`Cloud Run`), `Docker`, IaC, `FastAPI`, `Spring Boot`, `Django`, RESTful APIs, `SQL` (`PostgreSQL` / `PGVector`), `Redis`, `OpenFeature`, `Linux`, `Git`
+- **MLOps & Automation**: DevOps, `CI/CD`, `GitHub Actions`, `vLLM`, `Ollama`, Quantization, `Airflow`, Data Pipelines, Automated QA (`pytest`, `ruff`, `mypy`)
+- **Previously**: AI collaborations with **Chunghwa Post**, **CTCI**, and **OSE**; **TSMC Intelligent Manufacturing Curriculum**; CI, 4-layer testing & perf work on [`YanlinGTA`](https://github.com/howardtuan/YanlinGTA).
